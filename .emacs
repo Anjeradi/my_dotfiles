@@ -39,3 +39,15 @@
   (set-mark-command nil)
   (end-of-line)
   (forward-char 1))
+
+;; GDB configuration
+(setq
+ gdb-many-windows t
+ gdb-show-main t
+ gdb-show-changed-values t
+ gdb-delete-out-of-scope nil
+)
+
+;; movimiento del buffer
+(global-set-key (kbd "M-p") #'next-buffer)
+(global-set-key (kbd "M-n") #'previous-buffer)
